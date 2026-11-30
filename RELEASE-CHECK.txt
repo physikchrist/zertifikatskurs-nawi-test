@@ -1,0 +1,17 @@
+Zertifikatskurs NaWi - Release-Check
+
+MASTER HTML-Prüfung: OK
+
+Phase 1: Build=0 | Dateien=23 | Prüfung=OK
+Phase 2: Build=0 | Dateien=31 | Prüfung=OK
+Phase 3: Build=0 | Dateien=36 | Prüfung=OK
+Phase 4: Build=0 | Dateien=46 | Prüfung=OK
+
+Freischaltungsprogression:
+ Phase 1: erwartete Bereiche vorhanden=True; spätere Bereiche entfernt=True
+ Phase 2: erwartete Bereiche vorhanden=True; spätere Bereiche entfernt=True
+ Phase 3: erwartete Bereiche vorhanden=True; spätere Bereiche entfernt=True
+ Phase 4: erwartete Bereiche vorhanden=True; spätere Bereiche entfernt=True
+
+Geprüft: Build 1–4, lokale Links/Assets, Du-Ansprache-Schlüsselstellen, Entwicklungsreste, Ausschluss interner Redaktion, Phasenprogression.
+Hinweis: Externe Internetlinks wurden in diesem lokalen Release-Check nicht automatisiert auf Erreichbarkeit getestet.
