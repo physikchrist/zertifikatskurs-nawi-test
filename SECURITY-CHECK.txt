@@ -1,0 +1,3 @@
+Phase 1
+Spaetere Kursverzeichnisse wurden entfernt.
+MASTER-Verwaltung und Builddateien sind nicht enthalten.
